@@ -64,7 +64,7 @@ select{
 #TextboxText{
     transform: translateZ(2px) translateX(230px) translateY(-115px);
     position-anchor: middle;
-    font-family: deltarune;
+    font-family: papyrus;
     font-size: 28px;
 }
 #ExpressionImg{
