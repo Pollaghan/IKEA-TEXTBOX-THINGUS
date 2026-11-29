@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nemesys Textbox</title>
+    <link rel="icon" href="Normal.png">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/javascript" src="index.js"></script>
+</head>
+<body>
+<h1>ikea textbox generator for nemesys because i was bored and i wanted to make ikea thingus uh oh spaghettios my package :D</h1>
+<h2>WARNING this thing is bug CITY you will end up finding some kind of issue or something</h2>
+<h3>What text are we going to have</h3>
+<label>
+    <input onchange="
+    WidthChange()
+    TextChange()
+" type="text" id="TEXT">
+</label>
+<h3>What expression do we want the ikea ceo to have</h3>
+<label>
+    <select id="NemesysExpression" onchange="Changed();">
+        <option value="uhh">uhh</option>
+        <option value="Normal">Normal</option>
+        <option value="IKEA">IKEA :D</option>
+        <option value="Ikea Hat">IKEA HAT :D</option>
+        <option value="empty">eyes are evil</option>
+        <option value="sad">when the ikea is closed (sad)</option>
+        <option value="flip">upside down</option>
+        <option value="face">tiny face</option>
+    </select>
+</label>
+<img src="uhh.png" alt="uhh" id="ExpressionPreview">
+
+<h3>TextSpacing</h3>
+<label>
+    <input onchange="WidthChange()" type="number" id="TextSpacing">
+</label>
+<div id="TEXTBOX">
+    <div id="Row1">
+        <img src="UpLeftCorner.png" id="TopLeftCorner"><img src="TextboxTopEdge.png" id="Top"><img src="UpRightCorner.png" id="TopRightCorner"><div id="TextboxImg"><img src="uhh.png" id="ExpressionImg"></div><div id="TextboxText"><h3 id="TheText">Placeholder Text</h3></div>
+    </div><div id="Row2">
+        <img src="TextboxSideEdge.png" id="Left"><img src="TextboxCentre.png" id="Center"><img src="TextboxSideEdge.png" id="Right">
+    </div><div id="Row3">
+        <img src="DownLeftCorner.png" id="BottomLeftCorner"><img src="TextboxTopEdge.png" id="Bottom"><img src="DownRightCorner.png" id="BottomRightCorner">
+    </div>
+</div>
+<button id="Download" onclick="Download()">Download</button> <a href="https://www.ikea.com/gb/en/"><button id="ikeabutton">ikea</button></a>
+</body>
+</html>

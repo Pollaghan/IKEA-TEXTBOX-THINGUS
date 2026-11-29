@@ -1,0 +1,73 @@
+body{
+    background-image: url("blue.png");
+    image-rendering: pixelated;
+    font-family: Papyrus, serif;
+    color: yellow;
+}
+label{
+    color: yellow;
+    background-color: yellow;
+    border: 3px solid yellow;
+    border-radius: 3px;
+    margin: 20px;
+
+}
+input{
+    background: none;
+    border: none;
+    width: 500px;
+    color: blue;
+}
+select{
+    background: none;
+    border: none;
+    width: 500px;
+    color: blue;
+}
+#ExpressionPreview{
+    margin: 10px;
+}
+#Top{
+    width: 128px;
+    height: 128px;
+    aspect-ratio: unset;
+}
+#Right{
+    width: 128px;
+    height: 128px;
+    aspect-ratio: unset;
+    rotate: 180deg;
+}
+#Center{
+    width: 128px;
+    height: 128px;
+    aspect-ratio: unset;
+}
+#Bottom{
+    width: 128px;
+    height: 128px;
+    aspect-ratio: unset;
+    rotate: 180deg;
+}
+#Row1{
+    height: 128px;
+    aspect-ratio: unset;
+}
+#Row2{
+    height: 128px;
+    aspect-ratio: unset;
+}
+#Row3{
+    height: 128px;
+    aspect-ratio: unset;
+}
+#TextboxText{
+    transform: translateZ(2px) translateX(230px) translateY(-115px);
+    position-anchor: middle;
+    font-family: deltarune;
+    font-size: 28px;
+}
+#ExpressionImg{
+  transform: translateZ(0.1px) translateX(96px);
+    position-anchor: middle;
+}
